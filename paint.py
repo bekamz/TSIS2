@@ -38,7 +38,7 @@ def draw_ui(current_tool, current_color, current_size):
     pygame.draw.line(screen, (100, 100, 100), (0, 30), (WIDTH, 30), 2)
     
     status_text = f"Tool: {current_tool.upper()} | Color: {current_color} | Size (1,2,3): {current_size}px"
-    controls_text = "Press 'T' for Text | 'F' for Fill | 'S' to Save | Keys 1-3 for Size"
+    controls_text = "P=Pencil | E=Eraser | L=Line | R=Rect | C=Circle | F=Fill | T=Text | Ctrl+S=Save | 1-3 Size"
     
     status_surf = ui_font.render(status_text, True, COLORS['black'])
     controls_surf = ui_font.render(controls_text, True, COLORS['black'])
